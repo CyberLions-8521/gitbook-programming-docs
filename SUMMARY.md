@@ -60,6 +60,7 @@
   * [Autonomous Routines](zero-to-robot-with-xrp/xrp-level-0-new-to-programming/autonomous-routines.md)
 * [XRP Level 1: FRC-Style Basics](zero-to-robot-with-xrp/xrp-level-1-frc-style-basics/README.md)
   * [XRPMotor API (2026.2.2)](zero-to-robot-with-xrp/xrp-level-1-frc-style-basics/xrpmotor-api-2026.2.2.md)
+  * [Custom Keyboard Gamepads](zero-to-robot-with-xrp/xrp-level-1-frc-style-basics/custom-keyboard-gamepads.md)
   * [Make the Motors Spin](zero-to-robot-with-xrp/xrp-level-1-frc-style-basics/make-the-motors-spin.md)
   * [Joysticks and Driving](zero-to-robot-with-xrp/xrp-level-1-frc-style-basics/joysticks-and-driving.md)
   * [Controller Buttons and Servos](zero-to-robot-with-xrp/xrp-level-1-frc-style-basics/controller-buttons-and-servos.md)
